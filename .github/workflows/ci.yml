@@ -37,10 +37,10 @@ jobs:
         with:
           python-version: '3.12'
 
-      # Validate Harpe 0.15 with the compiler used for its release.
+      # Validate Harpe 0.16 with the compiler used for its release.
       - name: Install Jo
         run: |
-          curl -sSf https://jo-lang.org/install.sh | JO_VERSION=0.14.12 sh
+          curl -sSf https://jo-lang.org/install.sh | JO_VERSION=0.15.0 sh
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       - name: Install requirements
